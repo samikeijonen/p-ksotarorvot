@@ -12,7 +12,7 @@ textarea {
 	font-family: var(--font-family-sans);
 	font-size: var(--font-size-body);
 	line-height: var(--line-height-md);
-	word-wrap: break-word;
+	overflow-wrap: break-word;
 }
 
 body {
