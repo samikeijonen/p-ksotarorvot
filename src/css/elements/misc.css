@@ -10,8 +10,7 @@ address {
 }
 
 abbr,
-abbr[title],
-acronym {
+abbr[title] {
 	border-bottom: none;
 	cursor: help;
 	text-decoration: underline dotted;
@@ -21,8 +20,4 @@ mark,
 ins {
 	background-color: var(--color-primary-100);
 	text-decoration: none;
-}
-
-big {
-	font-size: 134%;
 }
